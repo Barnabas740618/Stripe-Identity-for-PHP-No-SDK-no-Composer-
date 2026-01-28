@@ -1,0 +1,9 @@
+Stripe Identity – PHP példa (SDK nélkül)
+Ez a projekt bemutatja, hogyan lehet a Stripe Identity szolgáltatást használni tiszta PHP‑ban, Composer és Stripe SDK nélkül.
+A kód egyetlen fájlban található, és cURL segítségével kommunikál a Stripe API‑val.
+A példa:
+• 	létrehoz egy Identity Verification Session‑t
+• 	átirányít a Stripe ellenőrző oldalára
+• 	visszatérés után lekéri az eredményt
+• 	megjeleníti a státuszt
+A felhasználó adatai be vannak égetve egy tömbbe, így bárki könnyen adaptálhatja saját rendszeréhez.

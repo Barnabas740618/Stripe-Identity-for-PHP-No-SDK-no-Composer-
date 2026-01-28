@@ -1,0 +1,9 @@
+Stripe Identity – PHP Example (No SDK, No Composer)
+This project demonstrates how to use Stripe Identity in pure PHP without Composer or the Stripe SDK.
+Everything is contained in a single file, and all API calls are made using cURL.
+The example:
+• 	creates an Identity Verification Session
+• 	redirects the user to Stripe’s verification flow
+• 	receives the return callback
+• 	fetches and displays the verification result
+The user data is hardcoded for demonstration purposes, so developers can easily integrate their own authentication logic.
